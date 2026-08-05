@@ -1,4 +1,6 @@
 # My-First-Repository
 This is my first Git repository.
-<br>
+
 Author - Aryaman Sachdev
+
+Hello Git !
